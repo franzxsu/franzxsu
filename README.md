@@ -26,13 +26,15 @@ From my university days, 2023 to 2025.
 They run in the browser and fit on your phone's home screen. Tap a picture to have a look.
 
 <p>
-  <a href="https://burnware-three.vercel.app/sky/"><img src="pics/sky.jpg" width="24%" alt="Sky: planes over a city with their flight numbers"></a>
-  <a href="https://burnware-three.vercel.app/floorplan/"><img src="pics/floor-plan.jpg" width="24%" alt="Floor Plan: a flat with furniture in 3D"></a>
-  <a href="https://burnware-three.vercel.app/shiori/"><img src="pics/shiori.jpg" width="24%" alt="Shiori: the home screen of a manga reader"></a>
-  <a href="https://github.com/franzxsu/private-dns"><img src="pics/private-dns.jpg" width="24%" alt="Private DNS: how many lookups were blocked today, with a chart"></a>
+  <a href="https://burnware-three.vercel.app/sky/"><img src="pics/sky.jpg" width="18%" alt="Sky: planes over a city with their flight numbers"></a>
+  <a href="https://burnware-three.vercel.app/landmarks/"><img src="pics/landmarks.jpg" width="18%" alt="Landmarks: the skyline of Manhattan with the names and heights of its towers"></a>
+  <a href="https://burnware-three.vercel.app/floorplan/"><img src="pics/floor-plan.jpg" width="18%" alt="Floor Plan: a flat with furniture in 3D"></a>
+  <a href="https://burnware-three.vercel.app/shiori/"><img src="pics/shiori.jpg" width="18%" alt="Shiori: the home screen of a manga reader"></a>
+  <a href="https://github.com/franzxsu/private-dns"><img src="pics/private-dns.jpg" width="18%" alt="Private DNS: how many lookups were blocked today, with a chart"></a>
 </p>
 
 - **[Sky](https://github.com/franzxsu/sky-tracker-live)**: names the planes, satellites and stars you point your phone at
+- **[Landmarks](https://github.com/franzxsu/landmark-finder)**: names the buildings and mountains you point your phone at
 - **[Floor Plan](https://github.com/franzxsu/floor-planner)**: measures a room through the camera and draws the plan
 - **[Shiori](https://github.com/franzxsu/manga-browser)**: a manga reader
 - **[Private DNS](https://github.com/franzxsu/private-dns)**: blocks ads and trackers on a phone and a PC. You run your own copy on Cloudflare's free plan.
